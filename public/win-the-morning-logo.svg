@@ -1,0 +1,7 @@
+<svg width="800" height="200" viewBox="0 0 800 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="90" stroke="#4356FF" stroke-width="20" fill="none"/>
+  <path d="M100 30C120 70 80 130 100 170" stroke="#4356FF" stroke-width="20" stroke-linecap="round"/>
+  <path d="M60 100h80" stroke="#4356FF" stroke-width="20" stroke-linecap="round"/>
+  <text x="220" y="120" font-family="Poppins" font-size="72" font-weight="600" fill="#414042">WIN THE</text>
+  <text x="220" y="180" font-family="Poppins" font-size="48" font-weight="400" fill="#A6A1A1">MORNING</text>
+</svg>
